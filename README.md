@@ -2,7 +2,10 @@
 
 > **Advent of TabPFN-4 · Door 22 ("Train Your Own nanoTabPFN")** · *Built with PriorLabs-TabPFN* · Author: **Nishant bhati**
 
-> **Walkthrough Video (Placeholder):** *~3-minute 1080p studio walkthrough (`exports/treeprior_nanotabpfn_door22.mp4`) and YouTube link will be attached here in Phase 3.*
+[![Watch the 3:30 TreePrior-nanoTabPFN Walkthrough on YouTube](assets/thumbnail_door22.png)](https://youtu.be/SIaK6QivLRY)
+
+- **Walkthrough Video (YouTube, 1080p):** https://youtu.be/SIaK6QivLRY
+- **Public Repository:** https://github.com/VELVRINN/treeprior-nanotabpfn
 
 ![Sprout's 2D Boundary Evolution: MLPPrior vs. TreePrior vs. HybridPrior across steps 0 to 2,500 on Axis-Aligned and 45-degree Rotated Checkerboard](assets/clips/sprout_boundary_evolution.gif)
 
@@ -44,6 +47,9 @@ probs, attn_layers = clf.predict_proba(X_test, return_attention=True)  # Layer 1
 ```
 
 ```bash
+# 0. Clone the public repository (zero API keys required)
+git clone https://github.com/VELVRINN/treeprior-nanotabpfn.git && cd treeprior-nanotabpfn
+
 # 1. Verify all invariants, cached audits, 6 figures, GIF, shared weights, and Streamlit AppTest (0 API tokens)
 OMP_NUM_THREADS=1 make verify
 

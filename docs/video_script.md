@@ -1,6 +1,8 @@
 # Door 22 Walkthrough Video Script — TreePrior-nanoTabPFN (`Qwen3-TTS Ryan` Documentary Cut)
 
-- **Target Pacing:** Natural Documentary (`1.03x` Ryan) | **Spoken Words:** 418 | **Pauses + 1.35s Resolution Tail:** 6.93s | **Estimated Runtime:** ~216–200s (~3:10)
+- **Walkthrough Video (YouTube):** https://youtu.be/SIaK6QivLRY
+- **Public Repository:** https://github.com/VELVRINN/treeprior-nanotabpfn
+- **Target Pacing:** Natural Documentary (`1.065x` Ryan, `3:30` final cut) | **Spoken Words:** 418 | **Pauses + 1.35s Resolution Tail:** 6.93s | **Final Runtime:** `209.73 s` (`3:30`)
 - **Voice Direction (`instruct`):** `Calm, warm, confident male tech explainer speaking at a steady unhurried pace with natural pauses, clear articulation, and friendly energy.`
 - **Editorial Style:** Native `1920×1080` `30 fps` 2D boundary-evolution MP4, `2×` supersampled Ken Burns drift + progressive panel spotlights across `fig1..fig6`, framed `1740×820` Playwright demos of Sprout's Prior Forge, `3 px` animated emerald bottom hairline + chapter ticks, fade-in/out lower-thirds, warm `420 Hz` low-pass `Cmaj9→Am9→Fmaj9→G6sus4` underscore, and `-14 LUFS` EBU R128 mastering.
 

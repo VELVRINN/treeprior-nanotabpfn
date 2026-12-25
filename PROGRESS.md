@@ -48,10 +48,13 @@ Build **TreePrior-nanoTabPFN**: a rigorous, zero-confounder structural inductive
   - Authored 7-beat ~135 WPM documentary script (`src/video_script.py` -> `docs/video_script.md`, `418` words, 13 chunks) and ran one brief Colab T4 TTS pass (`door22-tts`, `Qwen3-TTS-12Hz-1.7B-CustomVoice`, Speaker `Ryan`), downloaded WAVs to gitignored `exports/audio_ryan/`, and terminated Colab immediately (`No active sessions found`).
   - Built & mastered documentary-grade 1080p walkthrough (`src/render_walkthrough_video.py` -> gitignored `exports/treeprior_nanotabpfn_door22.mp4`): `68.50 MB`, `209.73 s` (`3:30`), `1920×1080` `30 fps` H.264 High (`yuv420p`, `+faststart`), `48 kHz` stereo AAC `192 kbps`, `av_sync_delta_s = 0.0000 s`, EBU R128 `-14.5 LUFS` / `LRA 3.7 LU` / True Peak `-1.6 dBFS`, smooth tail decay (`-14.60 → -47.53 dB`), native `1080p` `30 fps` Sprout boundary animation, `2×` supersampled Ken Burns + panel spotlights (`fig1..fig6`), framed `1740×820` Playwright app recordings (`tab1_forge`, `tab2_causal`, `tab3_openml`), visually audited via 43-frame 5s contact sheet (`audit_after_cs.png`) and 6 full-res QA frames (`qa1..qa6`).
   - Built matching YouTube thumbnail (`src/make_thumbnail.py` -> `assets/thumbnail_door22.png`, `1280×720`, `620.5 KiB < 2 MB`, bottom-right `160×60` safe zone clear), visually verified at full `1280×720` and temporary `320×180` mobile preview (temp file removed), and added thumbnail validation to `tests/test_phase2_app.py`.
-  - Verified local `OMP_NUM_THREADS=1 make verify`, initialized local `git` on `main` (`Nishant bhati`, `VELVRINN@users.noreply.github.com`, NO remote / NO push), and verified a true fresh clone in `/tmp/treeprior_clone_test` (zero `.env`, zero `data/openml_cache/`, zero `weights/all_seeds/`).
+  - Verified local `OMP_NUM_THREADS=1 make verify`, initialized local `git` on `main` (`Nishant bhati`, `VELVRINN@users.noreply.github.com`), and verified a true fresh clone in `/tmp/treeprior_clone_test` (zero `.env`, zero `data/openml_cache/`, zero `weights/all_seeds/`).
+- Published **Advent of TabPFN-4 Door 22 (`TreePrior-nanoTabPFN`)**:
+  - **YouTube Walkthrough (3:30, 1080p):** https://youtu.be/SIaK6QivLRY
+  - **Public GitHub Repository:** https://github.com/VELVRINN/treeprior-nanotabpfn
 
 ## In progress
-- Phase 3 complete and locally committed — paused cleanly before adding a GitHub remote or running `git push`.
+- None (Door 22 submission complete and live).
 
 ## Decisions
 - Match `automl/nanoTabPFN` (`arXiv:2511.03634`, Apache-2.0) architecture verbatim (`embedding_size=96`, `num_attention_heads=4`, `mlp_hidden_size=192`, `num_layers=3`, `num_outputs=2` -> `356,066` trainable params) with inference-only `return_attention=True` instrumentation that adds zero parameters and zero training overhead.
@@ -61,4 +64,4 @@ Build **TreePrior-nanoTabPFN**: a rigorous, zero-confounder structural inductive
 - None.
 
 ## Next step
-- Wait for user to upload `exports/treeprior_nanotabpfn_door22.mp4` + `assets/thumbnail_door22.png` to YouTube and provide the YouTube URL and target GitHub repo URL for final README badge update and `git push`.
+- Submission complete and verified live; wait for user instructions for any next Advent door or follow-up.
