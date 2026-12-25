@@ -1,0 +1,36 @@
+# Secrets & local configs
+.env
+*.env
+.env.*
+*secret*
+*token*
+*api_key*
+kaggle.json
+*.textClipping
+
+# Raw OpenML & HDF5 caches (never commit raw downloads)
+data/openml_cache/
+data/h5_cache/
+results/cache/
+.cache/
+weights/all_seeds/
+
+# Media exports (walkthrough MP4/WAV & temporary render scratch)
+exports/*.mp4
+exports/*.wav
+exports/*.tgz
+exports/tts_*
+exports/audio_*
+exports/render_tmp*
+exports/*preview*
+
+# Python / OS caches
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+._*
+Thumbs.db

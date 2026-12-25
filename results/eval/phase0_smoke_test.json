@@ -1,0 +1,65 @@
+{
+  "platform": "kaggle_cloud_gpu",
+  "torch_version": "2.11.0+cu130",
+  "gpu_name": "Tesla T4",
+  "model_invariants": {
+    "n_params": 356066.0,
+    "attn_mode_diff": 1.9371509552001953e-07,
+    "col_perm_diff": 2.1606683731079102e-07,
+    "train_perm_diff": 1.6391277313232422e-07,
+    "test_perm_diff": 1.9371509552001953e-07,
+    "test_to_test_leak_diff": 0.0
+  },
+  "parity_25_steps": {
+    "accelerator": "cuda",
+    "gpu_name": "Tesla T4",
+    "steps": 25,
+    "cpu_loss_first": 0.69451,
+    "gpu_loss_first": 0.69451,
+    "cpu_loss_last": 0.69311,
+    "gpu_loss_last": 0.69311,
+    "max_abs_loss_diff": 1e-06,
+    "mean_abs_loss_diff": 0.0,
+    "cpu_median_ms_per_step": 3149.55,
+    "gpu_median_ms_per_step": 236.77
+  },
+  "timing_100_steps": {
+    "cuda_100": {
+      "total_s": 19.035,
+      "loss_first": 0.69227,
+      "loss_last": 0.68106,
+      "loss_tail10_mean": 0.68678,
+      "peak_vram_mb": 4245.2,
+      "median_projection": {
+        "ms_per_step": 162.5,
+        "fast_1500_steps_min": 4.06,
+        "full_2500_steps_min": 6.77,
+        "full_9runs_2500_steps_min": 60.94
+      },
+      "mean_projection": {
+        "ms_per_step": 190.12,
+        "fast_1500_steps_min": 4.75,
+        "full_2500_steps_min": 7.92,
+        "full_9runs_2500_steps_min": 71.3
+      }
+    },
+    "cpu_100": {
+      "total_s": 248.414,
+      "loss_first": 0.69227,
+      "loss_last": 0.68104,
+      "loss_tail10_mean": 0.68678,
+      "median_projection": {
+        "ms_per_step": 1849.45,
+        "fast_1500_steps_min": 46.24,
+        "full_2500_steps_min": 77.06,
+        "full_9runs_2500_steps_min": 693.54
+      },
+      "mean_projection": {
+        "ms_per_step": 2489.91,
+        "fast_1500_steps_min": 62.25,
+        "full_2500_steps_min": 103.75,
+        "full_9runs_2500_steps_min": 933.72
+      }
+    }
+  }
+}

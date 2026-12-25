@@ -1,0 +1,19 @@
+{
+  "id": "avioon/door22-p1-eval-suite",
+  "title": "door22-p1-eval-suite",
+  "code_file": "run_p1_eval_suite.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": "true",
+  "enable_gpu": "true",
+  "enable_tpu": "false",
+  "enable_internet": "true",
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [
+    "avioon/door22-p1-train-mlp",
+    "avioon/door22-p1-train-tree",
+    "avioon/door22-p1-train-hybrid"
+  ],
+  "model_sources": []
+}

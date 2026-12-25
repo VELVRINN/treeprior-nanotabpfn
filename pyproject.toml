@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nanotabpfn-tree"
+version = "0.1.0"
+description = "TreePrior-nanoTabPFN: Zero-Confounder Structural Inductive Bias Study for Tabular Foundation Models (Advent of TabPFN-4 Door 22)"
+requires-python = ">=3.11"
+authors = [{ name = "Nishant bhati" }]
+dependencies = [
+    "torch>=2.2.0",
+    "numpy>=1.26.0",
+    "scipy>=1.11.0",
+    "pandas>=2.1.0",
+    "scikit-learn>=1.4.0",
+    "openml>=0.14.0",
+    "lightgbm>=4.3.0",
+    "schedulefree>=1.2.7",
+    "h5py>=3.10.0",
+    "matplotlib>=3.8.0",
+    "streamlit>=1.35.0",
+    "pytest>=8.0.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["nanotabpfn_tree*"]
